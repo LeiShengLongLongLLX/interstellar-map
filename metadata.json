@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Interstellar Map 3D",
+  "description": "An interactive 3D visualization of stars within 100 light-years of Earth using Gemini 2.5 to generate astronomical data.",
+  "requestFramePermissions": []
+}
